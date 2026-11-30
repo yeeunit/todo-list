@@ -1,36 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<Todo List>
 
-## Getting Started
+할 일 체크리스트를 관리할 수 있는 Next.js 기반 웹 애플리케이션입니다.
+할 일 등록 및 삭제, 완료 여부 체크, 제목/메모/이미지를 수정할 수 있습니다.
 
-First, run the development server:
+<사용 방법>
 
-```bash
+1. 메인 페이지에서 할 일을 입력하여 추가하기 버튼을 클릭하거나 엔터를 쳐서 할 일을 생성합니다.
+2. 할 일 제목 좌측의 체크 버튼을 클릭하여 할 일의 완료 상태를 변경합니다.
+3. 할 일 제목을 클릭하면 상세 페이지로 이동합니다.
+4. 상세 페이지에서 제목, 완료 여부, 메모, 이미지를 변경하고 수정 완료 버튼을 눌러 저장합니다.
+5. 상세 페이지에서 삭제하기 버튼을 누르면 해당 할 일이 삭제되고 메인 화면으로 이동합니다.
+
+<설치 및 실행 방법>
+프로젝트 폴더에서 다음 명령어를 순서대로 실행합니다.
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+개발 서버가 실행되면 브라우저에서 http://localhost:3000 에 접속합니다.
